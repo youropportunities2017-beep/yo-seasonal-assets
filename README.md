@@ -1,0 +1,1 @@
+# yo-seasonal-assets
